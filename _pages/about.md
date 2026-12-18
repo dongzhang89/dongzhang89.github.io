@@ -71,6 +71,10 @@ I am a Professor (IEEE Senior Member) in the School of Computer Science and Tech
     <ul class="news-list">
         <li class="news-item">
             <span class="news-date">[2026/12]</span>
+            <span class="news-content">One paper about <span style="font-style: italic;">Referring Video Object Segmentation</span> is accepted by ICLR!</span>
+        </li>
+        <li class="news-item">
+            <span class="news-date">[2026/12]</span>
             <span class="news-content">One paper about <span style="font-style: italic;">Video Anomaly Detection</span> is accepted by AAAI!</span>
         </li>
         <li class="news-item">
